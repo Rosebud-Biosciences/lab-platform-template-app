@@ -20,7 +20,7 @@ stores = [
     # (pyiceberg caches one after writing) deadlocks in the AWS SDK's
     # shutdown, so a Dagster step never exits and its run never finishes.
     # https://github.com/apache/arrow/issues/50188 -- lift once a fix ships.
-    "pyarrow>=15,<24",
+    "pyarrow>=26.0.1,<27",
     "pylance>=1.0",
     "deltalake>=1.0",
     "obstore>=0.11",
